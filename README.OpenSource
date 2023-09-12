@@ -1,8 +1,8 @@
 [
     {
-        "Name": "chromium_third_party_netty_tcnative",                   # 上游开源软件名全称
+        "Name": "chromium:netty_tcnative",                   # 上游开源软件名全称
         "License":      # 上游开源软件中包含的许可证信息
-        "License File": "log/License.txt"      # 许可证所在文件路径
+        "License File":       # 许可证所在文件路径
         "Version Number": "7eeb50be90c9ba0f6afa3375132df63942a0f32d",
         "Upstream URL": "https://chromium.googlesource.com/external/netty-tcnative.git@7eeb50be90c9ba0f6afa3375132df63942a0f32d",   # 上游软件包发布地址
         "Description": "第三方软件netty-tcnative"           # 开源软件功能描述
