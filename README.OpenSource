@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "netty_tcnative",
+        "License": "Apache-2.0",
+        "License File": "LICENSE.txt",
+        "Version Number": "035726f76293d142ec3c4464be0703605feb4d02",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/netty-tcnative.git@035726f76293d142ec3c4464be0703605feb4d02",
+        "Description": "第三方软件netty-tcnative，一个基于 Netty-Tcnative 的事件循环监控工具，可以帮助我们监控事件循环的状态和性能指标等信息。"
+    }
+]
